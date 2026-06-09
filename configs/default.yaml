@@ -1,0 +1,14 @@
+# Default experiment configuration
+experiment:
+  name: "default"
+  seed: 42
+  output_dir: "data/results"
+
+simulation:
+  dt: 0.001
+  duration: 10.0
+  gravity: [0, 0, -9.81]
+
+robot:
+  dof: 6
+  control_frequency: 1000  # Hz
